@@ -1,13 +1,28 @@
-# Folder Vendor (Composer / Library)
-vendor/
-
-# File konfigurasi dan lock file composer
-composer.json
-composer.lock
-
-# Environment
+*.log
+.DS_Store
 .env
-
-# # Upload Folder (Abaikan file gambarnya, simpan foldernya saja)
-# assets/img/hewan/*
-# !assets/img/hewan/.gitkeep
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/database/database.sqlite
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
